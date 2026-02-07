@@ -46,7 +46,7 @@ desired size, it usage is:
   ./mk-list [-f] [-v#] <spelling categories> <size>
 where <spelling categories> is one of the above spelling categories
 (the english and special categories are automatically included as well
-as all sub-categories) and <size> is the desired desired size.  The
+as all sub-categories) and <size> is the desired size.  The
 "-v" option can be used to used to also include the appropriate
 variants file up to level '#'.  The normal output will be a sorted
 word list.  If you rather see what files will be included, use the
@@ -151,7 +151,7 @@ Size 35 is the recommended small size, 50 the medium and 70 the large.
 For spell checking I recommend using 60.  Sizes 70 and below contain
 words found in most dictionaries while the 80 size contains all the
 strange and unusual words people like to use in word games such as
-Scrabble (TM).  While a lot of the the words in the 80 size are not
+Scrabble (TM).  While a lot of the words in the 80 size are not
 used very often, they are all generally considered valid words in the
 English language.  The 95 contains just about every English word in
 existence and then some.  Many of the words at the 95 level will

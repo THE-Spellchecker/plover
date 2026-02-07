@@ -32,7 +32,7 @@ Before designing the specific layout for your system, you'll have to select the 
 
 - **Hobbyist Board Compatibility**: Consider whether the board layout you choose will be compatible with existing hobbyist boards. Many existing hobbyist boards only have two rows of keys, and some boards only have 2 thumb keys on each hand, which might restrict the number the keys you can include in your custom layout. 
 
-- **Traditional Keyboard Compatibility**: Consider whether the board layout you choose will be compatible with traditional Qwerty keyboards. The English stenotype system is compatible, but an additional row would be problemmatic due to the awkward horizontal stagger on most keyboards - notice how the number row on most keyboards are offset by the width of half a key, which makes chording them difficult. 
+- **Traditional Keyboard Compatibility**: Consider whether the board layout you choose will be compatible with traditional Qwerty keyboards. The English stenotype system is compatible, but an additional row would be problematic due to the awkward horizontal stagger on most keyboards - notice how the number row on most keyboards are offset by the width of half a key, which makes chording them difficult. 
 
 - **Single-handed Layouts**: It is possible to create systems that use single-handed layouts; many of these systems would have to assign more keys to each finger in order to make up for the reduced number of fingers used in chording. Be careful in the design to avoid layouts that force your fingers to shift to awkward or impossible positions. 
 

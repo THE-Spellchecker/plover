@@ -151,7 +151,7 @@ class KeyboardEmulation(GenericKeyboardEmulation):
             for mod in mods:
                 self._press_key(mod, False)
 
-        # Key press can not be emulated - send unicode symbol instead.
+        # Key press cannot be emulated - send unicode symbol instead.
         elif self._can_send_unicode:
             # This check is needed in case the keymap layout (somehow) doesn't have one of ctrl+shift+u mapped, which
             # would cause infinite recursion trying to send one of those keys using the Unicode input.

@@ -546,7 +546,7 @@ class ConfigWindow(QDialog, Ui_ConfigWindow, WindowStateMixin):
                             "This only applies when using Linux/BSD and not using X11.\n\n"
                             "When wayland-auto is selected,"
                             "Plover is only able detect the first keyboard layout\n"
-                            "and can not detect to layout switches."
+                            "and cannot detect to layout switches."
                         ),
                         additional_widget_classes=[
                             partial(
@@ -554,7 +554,7 @@ class ConfigWindow(QDialog, Ui_ConfigWindow, WindowStateMixin):
                                 _(
                                     "When wayland-auto is selected, "
                                     "Plover is only able detect the first keyboard layout "
-                                    "and can not detect to layout switches."
+                                    "and cannot detect to layout switches."
                                 ),
                             )
                         ],

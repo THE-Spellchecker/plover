@@ -182,7 +182,7 @@ rather than deleting three characters and inserting seven, the renderer only
 needs to insert four.
 
 Insertions and deletions may be undone if the undo macro is executed;
-key combinations, however, can not be undone, because many key combinations do
+key combinations, however, cannot be undone, because many key combinations do
 not have a neat inverse.
 
 ### Hooks

@@ -180,7 +180,7 @@ LLKHF_LOWER_IL_INJECTED = 0x0002
 LLKHF_INJECTED = 0x0010
 
 
-# Process utils code code based on psutil implementation.
+# Process utils code based on psutil implementation.
 
 OpenProcess = windll.kernel32.OpenProcess
 OpenProcess.argtypes = [

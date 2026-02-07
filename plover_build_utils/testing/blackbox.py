@@ -118,7 +118,7 @@ def blackbox_test(cls_or_fn):
                 # Recursively apply the decorator to each test function.
                 new_fn = blackbox_test(fn)
                 setattr(WrapperClass, name, new_fn)
-        # Return the wrappped class
+        # Return the wrapped class
         return WrapperClass
 
     else:

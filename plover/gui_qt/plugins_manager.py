@@ -28,7 +28,7 @@ class PluginsManager(Tool, Ui_PluginsManager):
     ICON = ":/resources/plugins_manager.svg"
 
     # We use a class instance so the state is persistent
-    # accross different executions of the dialog when
+    # across different executions of the dialog when
     # the user does not restart.
     _packages = None
     _packages_updated = Signal()

@@ -2,7 +2,7 @@
 
 ## Environment setup
 
-To be able to setup a complete development environment, you'll need to manually
+To be able to set up a complete development environment, you'll need to manually
 install some system libraries (including the development version of your
 distribution corresponding packages):
 - log / notifications support: `libdbus` is needed.

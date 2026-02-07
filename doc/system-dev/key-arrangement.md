@@ -15,7 +15,7 @@ Take, for instance, the German sentence *"Ein sicheres Passwort besteht aus mind
 
 If we were to give every syllable its own chord, that would require us to stroke **6.25 chords per second** - far higher than the usual 3.5 to 4 chords per second speeds achieved by professionals. If, instead, we choose to give every word its own chord, that would give us **3.33 chords per second**, which is far more manageable. 
 
-In this case, we would ideally want to encode on average one word per stroke - while it would still require us to stroke at extremely fast speeds, pauses between sentences will give us ample time to catch up. Here is a German layout - it is similar to the English layout, where each chord is able to stroke one syllable, but it is also capable of writing multisyllable words in single strokes:
+In this case, we would ideally want to encode on average one word per stroke - while it would still require us to stroke at extremely fast speeds, pauses between sentences will give us ample time to catch up. Here is a German layout - it is similar to the English layout, where each chord is able to stroke one syllable, but it is also capable of writing multisyllabic words in single strokes:
 
 <div align="center"><img src="https://github.com/Kaoffie/steno_diags/blob/master/converted/de-plov.png?raw=true" width="500"></div>
 

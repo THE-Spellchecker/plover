@@ -49,7 +49,7 @@ While you are testing your layout, take note of these common pitfalls:
 
 - **Unexpected consonant clusters**: Sometimes, you might encounter a consonant structure that you failed to account for in your original layout draft or rule set. In this case, the -ND final consonant cluster wasn't accounted for, and we're forced to use the awkward stroke `FST` to input the word "hand". 
 
-- **Low briefing potential**: Briefing, or steno abbreviations, are great for increasing your input speed. There are two kinds of briefs: word briefs and phrase briefs. Take note of instances where you'd like to squeeze multisyllable words into a layout that can otherwise only do single syllables, or instances where you'd like to squeeze multiple words into a single stroke (especially common phrases like "in the") - it would be problematic if one of your goals is to achieve high speeds and you're unable to devise a method of creating briefs for these words or phrases effectively on your layout. 
+- **Low briefing potential**: Briefing, or steno abbreviations, are great for increasing your input speed. There are two kinds of briefs: word briefs and phrase briefs. Take note of instances where you'd like to squeeze multisyllabic words into a layout that can otherwise only do single syllables, or instances where you'd like to squeeze multiple words into a single stroke (especially common phrases like "in the") - it would be problematic if one of your goals is to achieve high speeds and you're unable to devise a method of creating briefs for these words or phrases effectively on your layout. 
 
 
 ## Disambiguation Test

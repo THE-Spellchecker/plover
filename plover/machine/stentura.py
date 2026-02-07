@@ -165,7 +165,7 @@ def _allocate_buffer():
 
 
 class _ProtocolViolationException(Exception):
-    """Something has happened that is doesn't follow the protocol."""
+    """Something has happened that it doesn't follow the protocol."""
 
     pass
 
@@ -347,7 +347,7 @@ def _make_request(buf, action, seq, p1=0, p2=0, p3=0, p4=0, p5=0, data=None):
     - buf: The buffer used for the packet. Should be bytearray() and big
     enough, as it will not be extended as needed.
     - action: The action for the packet.
-    - seq: The sequence numbe for the packet.
+    - seq: The sequence number for the packet.
     - p1 - p5: Parameter N for the packet (default: 0).
     - data: The data to add to the packet as a sequence of bytes, if any
     (default: None).

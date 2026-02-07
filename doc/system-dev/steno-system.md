@@ -1,6 +1,6 @@
 # Types of Stenographic Systems
 
-The first thing you'll have to decide when designing a stenographic system for your language is what kind of system you would like to design. This is highly dependant on the phonology and the orthography of the language that you're designing for, and the intended purpose of the system.
+The first thing you'll have to decide when designing a stenographic system for your language is what kind of system you would like to design. This is highly dependent on the phonology and the orthography of the language that you're designing for, and the intended purpose of the system.
 
 
 ## Comparing Stenographic Systems

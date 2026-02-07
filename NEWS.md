@@ -571,7 +571,7 @@ No significant changes.
 ### Breaking Changes
 
 - `StenoDictionaryCollection.casereverse_lookup` now returns a `set` (instead of a `list`). (#1066)
-- The API for providing i18n support as been changed: see `doc/i18n.md` for more information. (#1258)
+- The API for providing i18n support has been changed: see `doc/i18n.md` for more information. (#1258)
 
 ### New
 
